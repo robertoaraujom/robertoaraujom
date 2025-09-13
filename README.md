@@ -5,6 +5,10 @@ I build **security-focused Windows applications** (native + Electron) and end-to
 
 > **Focus:** Secure Windows apps, licensing/protection layers, low-level hooks, safe updaters, high-throughput backends, and AI systems with retrieval/evaluation.
 
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=robertoaraujom.robertoaraujom" alt="Visitors" />
+</p>
+
 ---
 
 ## 🔐 Security & Windows Internals
@@ -124,6 +128,7 @@ I build **security-focused Windows applications** (native + Electron) and end-to
 </p>
 
 ---
+
 
 ## 📫 Contact
 <p>
