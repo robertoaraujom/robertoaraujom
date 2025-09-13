@@ -24,7 +24,7 @@ I build **security-focused Windows applications** (native + Electron) and end-to
   <img alt="Manual DLL Loader" src="https://img.shields.io/badge/Manual%20DLL%20Loader-444444?style=for-the-badge"/>
 </p>
 
-**Security techniques (highlights):** tamper-protection, anti-debug heuristics, license enforcement, kernel/UM boundaries awareness, structured crash capture (minidumps), guarded updaters & rollout controls, API hardening (rate limits, abuse detection), secure storage (DPAPI + key split), Authenticode signing flows, smart-card PIN UX.
+**Security techniques (highlights):** tamper-protection, anti-debug heuristics, license enforcement, kernel/UM boundaries awareness, structured crash capture (minidumps), guarded updaters & rollout controls, API hardening (rate limits, abuse detection), secure storage (key split), Authenticode signing flows.
 
 ---
 
